@@ -9,7 +9,7 @@ the landing page for HxS Linux.
 serve with any HTTP server, e.g. python's `http.server`:
 
 ```sh
-python3 -m http.server 8000
+python3 -m http.server -d src/ 8000
 ```
 
 then open [`localhost:8000`](http://localhost:8000).

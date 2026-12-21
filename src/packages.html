@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>HxS Linux :: packages</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="packages.style.css" />
+        <link rel="icon" href="./assets/hxs-logo.png" />
+    </head>
+    <body>
+        <a href="./index.html" class="small-button">&lt; intro</a>
+        <div id="intro">
+            <h1 id="title">package listing</h1>
+            <noscript
+                ><p>
+                    JavaScript is needed to parse and present the package lists.
+                </p></noscript
+            >
+            <div id="repository-chooser">
+                <button
+                    class="small-button repo-button"
+                    id="26a2"
+                    data-repo="https://main.hxs.juanvel400.com/archive/26a2"
+                >
+                    26a2
+                </button>
+                <button
+                    class="small-button repo-button"
+                    id="stable"
+                    data-repo="https://main.hxs.juanvel400.com/archive/stable"
+                >
+                    stable
+                </button>
+                <button
+                    class="small-button repo-button"
+                    id="living"
+                    data-repo="https://main.hxs.juanvel400.com/archive/living"
+                >
+                    living
+                </button>
+            </div>
+            <div id="package-list">
+                <p id="package-count">No packages loaded.</p>
+                <div id="packages"></div>
+            </div>
+        </div>
+        <script src="./packages.script.js" defer></script>
+    </body>
+</html>
