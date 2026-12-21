@@ -1,13 +1,15 @@
 # hxs-homepage
 
-a simple website for the HxS landing page.
+the landing page for HxS Linux.
+
+> Available at [hxs.juanvel400.com](https://hxs.juanvel400.com)
 
 ## quick start
 
 serve with any HTTP server, e.g. python's `http.server`:
 
 ```sh
-python -m http.server 8000
+python3 -m http.server 8000
 ```
 
 then open [`localhost:8000`](http://localhost:8000).
