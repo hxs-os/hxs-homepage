@@ -1,5 +1,7 @@
 # hxs-homepage
 
+[![Deploy Worker](https://github.com/hxs-os/hxs-homepage/actions/workflows/publish.yml/badge.svg)](https://github.com/hxs-os/hxs-homepage/actions/workflows/publish.yml)
+
 the landing page for HxS Linux.
 
 > Available at [hxs.juanvel400.com](https://hxs.juanvel400.com)
