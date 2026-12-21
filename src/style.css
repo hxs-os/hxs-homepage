@@ -100,3 +100,23 @@ body {
 #source-website:hover {
     text-decoration: underline;
 }
+
+#intro {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+#title {
+    font-weight: 100;
+    font-size: 72px;
+}
+
+.subtitle {
+    font-weight: 100;
+    font-size: 48px;
+}
+
+#back {
+    color: #fffdf5;
+}
