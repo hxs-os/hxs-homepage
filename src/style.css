@@ -88,6 +88,7 @@ body {
 
 .small-button:hover {
     text-decoration: underline;
+    color: #fcfcfc;
     text-decoration-color: rgba(255, 253, 245, 1);
 }
 
@@ -119,4 +120,10 @@ body {
 
 #back {
     color: #fffdf5;
+}
+
+#smaller-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
 }
